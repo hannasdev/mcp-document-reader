@@ -1,0 +1,39 @@
+{
+  "name": "mcp-document-reader",
+  "version": "1.0.0",
+  "description": "MCP server for AI-assisted PDF reading with pagination, search, and page navigation.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-document-reader": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pdf",
+    "document",
+    "ai",
+    "llm"
+  ],
+  "author": "hannasdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hannasdev/mcp-document-reader.git"
+  },
+  "homepage": "https://github.com/hannasdev/mcp-document-reader",
+  "bugs": {
+    "url": "https://github.com/hannasdev/mcp-document-reader/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "unpdf": "^1.4.0",
+    "zod": "^4.3.6"
+  }
+}
