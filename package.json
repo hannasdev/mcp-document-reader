@@ -1,5 +1,5 @@
 {
-  "name": "@hanna.r/mcp-document-reader",
+  "name": "@hanna84/mcp-document-reader",
   "version": "1.0.0",
   "description": "MCP server for AI-assisted PDF reading with pagination, search, and page navigation.",
   "type": "module",
