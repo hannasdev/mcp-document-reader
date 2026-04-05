@@ -24,7 +24,7 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
   "mcpServers": {
     "documents": {
       "command": "npx",
-      "args": ["-y", "mcp-document-reader", "--stdio", "--dir", "/path/to/your/docs"]
+      "args": ["-y", "@hanna84/mcp-document-reader", "--stdio", "--dir", "/path/to/your/docs"]
     }
   }
 }
